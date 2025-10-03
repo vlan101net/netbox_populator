@@ -1,0 +1,7 @@
+Value MAC_ADDRESS ([a-fA-F0-9]+\:[a-fA-F0-9]+\:[a-fA-F0-9]+\:[a-fA-F0-9]+\:[a-fA-F0-9]+\:[a-fA-F0-9]+)
+Value AP_NAME ([a-zA-Z]{0,7}[0-9]AP[0-9]+)
+Value SLOT ([0-9])
+Value MODEL (AIR\-.*)
+
+Start
+  ^${AP_NAME}\s+${SLOT}\s+${MODEL}\s+${MAC_ADDRESS}\s+ -> Record
